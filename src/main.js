@@ -120,7 +120,6 @@ document.addEventListener("DOMContentLoaded", () => {
   // Custom design filters & collection loaders
   setupCollectionFilters();
   setupFitExplainerTabs();
-  setupAiPreviewSimulator();
   setupScrollHeader();
   
   // Refresh UI
@@ -366,56 +365,6 @@ function setupFitExplainerTabs() {
         applyCarAnnotation();
       }
     });
-  });
-}
-
-// Setup AI Preview Simulator
-function setupAiPreviewSimulator() {
-  const selectDesign = document.getElementById("ai-mat-select");
-  const renderBtn = document.getElementById("ai-render-btn");
-  const previewBox = document.getElementById("ai-preview-window-canvas");
-
-  if (!selectDesign || !renderBtn || !previewBox) return;
-
-  selectDesign.innerHTML = "";
-  products.filter(p => p.collection !== "PhoneCases").forEach(p => {
-    const opt = document.createElement("option");
-    opt.value = p.id;
-    opt.textContent = `${p.name} (${p.collectionAr})`;
-    selectDesign.appendChild(opt);
-  });
-
-  renderBtn.addEventListener("click", () => {
-    const prodId = selectDesign.value;
-    const prod = products.find(p => p.id === prodId);
-    if (!prod) return;
-
-    renderBtn.textContent = "جاري رسم المعاينة بالذكاء الاصطناعي...";
-    renderBtn.disabled = true;
-
-    setTimeout(() => {
-      previewBox.innerHTML = `
-        <div style="position: absolute; inset:0; background: linear-gradient(rgba(20,15,10,0.85), rgba(27,22,17,0.95)); border-radius: 4px; overflow:hidden;">
-          <div style="position: absolute; top: 15%; right: 25%; width: 25px; height: 75px; background: #333; border: 2px solid #555; transform: skewY(-10deg); border-radius:3px; box-shadow: 2px 2px 10px rgba(0,0,0,0.5);"></div>
-          <div style="position: absolute; top: 25%; right: 45%; width: 35px; height: 50px; background: #333; border: 2px solid #555; transform: skewY(-10deg); border-radius:3px; box-shadow: 2px 2px 10px rgba(0,0,0,0.5);"></div>
-          
-          <div style="position: absolute; bottom: 0; left: 10%; right: 10%; height: 60%; transform: perspective(200px) rotateX(40deg); transform-origin: bottom; background-color: ${prod.primaryColor}; border: 6px solid ${prod.patternColor}; border-bottom-width:12px; border-radius: 8px; box-shadow: 0 -15px 40px rgba(0,0,0,0.6); overflow:hidden;">
-            <div style="position: absolute; inset:0; opacity:0.25; background-image: radial-gradient(${prod.patternColor} 2px, transparent 0); background-size: 15px 15px;"></div>
-            <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(45deg); width: 60px; height: 60px; border: 2px solid ${prod.patternColor}; display:flex; align-items:center; justify-content:center;">
-              <div style="width: 25px; height: 25px; background-color: ${prod.patternColor}; border-radius:50%;"></div>
-            </div>
-            <div style="position: absolute; top:0; left:0; right:0; height:8px; background: repeating-linear-gradient(90deg, ${prod.patternColor}, ${prod.patternColor} 3px, transparent 3px, transparent 6px);"></div>
-            <div style="position: absolute; bottom:0; left:0; right:0; height:8px; background: repeating-linear-gradient(90deg, ${prod.patternColor}, ${prod.patternColor} 3px, transparent 3px, transparent 6px);"></div>
-          </div>
-          
-          <div style="position: absolute; top:0; left:0; width: 15%; height: 100%; background: linear-gradient(to right, #0a0806, transparent);"></div>
-          <div style="position: absolute; inset:0; background: linear-gradient(to bottom, #000, transparent 40%); pointer-events:none;"></div>
-          <div style="position: absolute; bottom: 5px; right: 5px; background: var(--color-brass-alpha20); color: var(--color-brass-light); padding: 4px 10px; font-size: 10px; font-weight: 500; border-radius:3px; letter-spacing:1px; z-index:30;">PREVIEW REAL-TIME</div>
-        </div>
-      `;
-      renderBtn.textContent = "تحديث المعاينة 🔄";
-      renderBtn.disabled = false;
-    }, 800);
   });
 }
 
