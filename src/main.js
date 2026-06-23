@@ -58,7 +58,7 @@ const whatsappBaseUrl = "https://wa.me/962795804906"; // Roqi Style Jordan Whats
 const instagramBaseUrl = "https://instagram.com/roqi_style"; // Instagram page direct link
 
 // State Variables
-let selectedCar = JSON.parse(localStorage.getItem("orientalis_selected_car")) || null;
+let selectedCar = JSON.parse(localStorage.getItem("roqi_style_selected_car")) || null;
 let currentFitType = "v1";
 
 // DOM Elements
@@ -178,7 +178,7 @@ function setupCarSelector() {
     const modelText = carModelSelect.options[carModelSelect.selectedIndex].text;
     
     selectedCar = { make: makeText, model: modelText, fit: currentFitType };
-    localStorage.setItem("orientalis_selected_car", JSON.stringify(selectedCar));
+    localStorage.setItem("roqi_style_selected_car", JSON.stringify(selectedCar));
     applyCarAnnotation();
     
     const target = document.getElementById("bestsellers");
@@ -188,7 +188,7 @@ function setupCarSelector() {
   carNotListedBtn.addEventListener("click", () => {
     selectedCar = { make: "تفصيل خاص", model: "طراز مخصص", fit: "custom" };
     currentFitType = "custom";
-    localStorage.setItem("orientalis_selected_car", JSON.stringify(selectedCar));
+    localStorage.setItem("roqi_style_selected_car", JSON.stringify(selectedCar));
     applyCarAnnotation();
     syncFitTypeUI();
     
@@ -237,7 +237,7 @@ function applyCarAnnotation() {
 
     document.getElementById("reset-car-btn").addEventListener("click", () => {
       selectedCar = null;
-      localStorage.removeItem("orientalis_selected_car");
+      localStorage.removeItem("roqi_style_selected_car");
       if (annotationBanner) annotationBanner.remove();
       carMakeSelect.value = "";
       carModelSelect.value = "";
@@ -362,7 +362,7 @@ function setupFitExplainerTabs() {
       currentFitType = fit;
       if (selectedCar) {
         selectedCar.fit = fit;
-        localStorage.setItem("orientalis_selected_car", JSON.stringify(selectedCar));
+        localStorage.setItem("roqi_style_selected_car", JSON.stringify(selectedCar));
         applyCarAnnotation();
       }
     });
