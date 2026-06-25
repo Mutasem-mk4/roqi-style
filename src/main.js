@@ -3,7 +3,8 @@ const products = [
   { id: "royal-red", name: "سجاد رُقي الأحمر الملكي (Royal Red)", collection: "Mats", collectionAr: "الأحمر الملكي", currentPrice: 70, originalPrice: 100, image: "/royal-red.jpg", tag: "الأكثر مبيعاً" },
   { id: "royal-blue", name: "سجاد رُقي الأزرق الملكي (Royal Blue)", collection: "Mats", collectionAr: "الأزرق الملكي", currentPrice: 70, originalPrice: 100, image: "/royal-blue.jpg", tag: "جديد" },
   { id: "luxury-black", name: "سجاد رُقي الأسود الفاخر (Luxury Black)", collection: "Mats", collectionAr: "الأسود الفاخر", currentPrice: 70, originalPrice: 100, image: "/luxury-black.jpg", tag: "الأكثر مبيعاً" },
-  { id: "classic-brown", name: "سجاد رُقي البني الكلاسيكي (Classic Brown)", collection: "Mats", collectionAr: "البني الكلاسيكي", currentPrice: 70, originalPrice: 100, image: "/classic-brown.jpg", tag: "كلاسيك" }
+  { id: "classic-brown", name: "سجاد رُقي البني الكلاسيكي (Classic Brown)", collection: "Mats", collectionAr: "البني الكلاسيكي", currentPrice: 70, originalPrice: 100, image: "/classic-brown.jpg", tag: "كلاسيك" },
+  { id: "rose-pink", name: "سجاد رُقي الوردي المخملي (Rose Pink)", collection: "Mats", collectionAr: "الوردي المخملي", currentPrice: 70, originalPrice: 100, image: "/rose-pink.jpg", tag: "جديد" }
 ];
 
 // Car Models Database
