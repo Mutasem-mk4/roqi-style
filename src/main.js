@@ -1,45 +1,9 @@
 // Complete Products Database containing all 27 mat designs + 4 phone cases
 const products = [
-  // Collection 1: Classics (الكلاسيكية)
-  { id: "saffron", name: "Saffron", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#a35329", patternColor: "#e6c387", tag: "الأكثر مبيعاً" },
-  { id: "al-layl", name: "Al-Layl", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#16202b", patternColor: "#d4b870", tag: "الكلاسيكية" },
-  { id: "olive", name: "Olive", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#3e4834", patternColor: "#e6c9a8", tag: "الأكثر مبيعاً" },
-  { id: "luna", name: "Luna", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#7d323b", patternColor: "#f3e1c9", tag: "الكلاسيكية" },
-  { id: "altai", name: "Altai", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#573d26", patternColor: "#d4b069", tag: "الكلاسيكية" },
-  { id: "chai", name: "Chai", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#9c7c5d", patternColor: "#efe0ca", tag: "الكلاسيكية" },
-  { id: "henna", name: "Henna", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#8c2d19", patternColor: "#e6cdac", tag: "الكلاسيكية" },
-  { id: "kapadokya", name: "Kapadokya", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#2b3e50", patternColor: "#f0dfc5", tag: "الكلاسيكية" },
-  { id: "laska", name: "Láska", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#d5c7b3", patternColor: "#7d6f5c", tag: "الكلاسيكية" },
-  { id: "oasis", name: "Oasis", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#294a37", patternColor: "#dcd1ba", tag: "الكلاسيكية" },
-  { id: "pearl", name: "Pearl", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#ece6db", patternColor: "#5e5449", tag: "الكلاسيكية" },
-  { id: "zahra", name: "Zahra", collection: "Classics", collectionAr: "الكلاسيكية", currentPrice: 70, originalPrice: 100, primaryColor: "#6e3d54", patternColor: "#ebdcc3", tag: "الكلاسيكية" },
-
-  // Collection 2: Classics II (الكلاسيكية II)
-  { id: "kizil", name: "Kızıl", collection: "ClassicsII", collectionAr: "الكلاسيكية II", currentPrice: 70, originalPrice: 100, primaryColor: "#9b1f23", patternColor: "#eed4a5", tag: "إرث جديد" },
-  { id: "zelen", name: "Zelen", collection: "ClassicsII", collectionAr: "الكلاسيكية II", currentPrice: 70, originalPrice: 100, primaryColor: "#1b3c2c", patternColor: "#e5d0ab", tag: "الكلاسيكية II" },
-  { id: "purpur", name: "Purpur", collection: "ClassicsII", collectionAr: "الكلاسيكية II", currentPrice: 70, originalPrice: 100, primaryColor: "#512a5c", patternColor: "#f3dfc1", tag: "الكلاسيكية II" },
-  { id: "mavis", name: "Maviş", collection: "ClassicsII", collectionAr: "الكلاسيكية II", currentPrice: 70, originalPrice: 100, primaryColor: "#1e3b5c", patternColor: "#ebd3ac", tag: "الكلاسيكية II" },
-  { id: "lut", name: "Lut", collection: "ClassicsII", collectionAr: "الكلاسيكية II", currentPrice: 70, originalPrice: 100, primaryColor: "#696661", patternColor: "#edd9be", tag: "الكلاسيكية II" },
-
-  // Collection 3: Floral (الزهرية)
-  { id: "buket", name: "Buket", collection: "Floral", collectionAr: "الزهرية", currentPrice: 60, originalPrice: 100, primaryColor: "#7a2b37", patternColor: "#eddac4", tag: "نقوش زهرية" },
-  { id: "roshan", name: "Roshan", collection: "Floral", collectionAr: "الزهرية", currentPrice: 60, originalPrice: 100, primaryColor: "#263c4e", patternColor: "#eedbbd", tag: "الزهرية" },
-  { id: "sabira", name: "Sabira", collection: "Floral", collectionAr: "الزهرية", currentPrice: 60, originalPrice: 100, primaryColor: "#414f3b", patternColor: "#ebded0", tag: "الزهرية" },
-  { id: "gulzar", name: "Gulzar", collection: "Floral", collectionAr: "الزهرية", currentPrice: 60, originalPrice: 100, primaryColor: "#b85b30", patternColor: "#f5ebd6", tag: "الزهرية" },
-
-  // Collection 4: Designer (ديزاينر)
-  { id: "city", name: "City", collection: "Designer", collectionAr: "ديزاينر", currentPrice: 60, originalPrice: 100, primaryColor: "#171717", patternColor: "#ebd4a5", tag: "ديزاينر" },
-  { id: "guccio", name: "Guccio", collection: "Designer", collectionAr: "ديزاينر", currentPrice: 60, originalPrice: 100, primaryColor: "#3b2c24", patternColor: "#eedcc5", tag: "ديزاينر" },
-  { id: "louvre-vittone", name: "Louvre-Vittone", collection: "Designer", collectionAr: "ديزاينر", currentPrice: 60, originalPrice: 100, primaryColor: "#232731", patternColor: "#ebdcb9", tag: "ديزاينر" },
-  { id: "medusa", name: "Medusa", collection: "Designer", collectionAr: "ديزاينر", currentPrice: 60, originalPrice: 100, primaryColor: "#111111", patternColor: "#e1cf9b", tag: "حصري" },
-  { id: "plaid", name: "Plaid", collection: "Designer", collectionAr: "ديزاينر", currentPrice: 60, originalPrice: 100, primaryColor: "#4a2c2a", patternColor: "#ebded1", tag: "ديزاينر" },
-  { id: "tartan", name: "Tartan", collection: "Designer", collectionAr: "ديزاينر", currentPrice: 60, originalPrice: 100, primaryColor: "#1f3427", patternColor: "#eedcb6", tag: "ديزاينر" },
-
-  // Collection 5: Phone Cases (أغطية الهواتف)
-  { id: "saffron-case", name: "Saffron Phone Case", collection: "PhoneCases", collectionAr: "أغطية الهواتف", currentPrice: 40, originalPrice: 40, primaryColor: "#a35329", patternColor: "#e6c387", tag: "إكسسوار" },
-  { id: "sultan-case", name: "Sultan Phone Case", collection: "PhoneCases", collectionAr: "أغطية الهواتف", currentPrice: 40, originalPrice: 40, primaryColor: "#16202b", patternColor: "#d4b870", tag: "أغطية الهواتف" },
-  { id: "fairuz-case", name: "Fairuz Phone Case", collection: "PhoneCases", collectionAr: "أغطية الهواتف", currentPrice: 40, originalPrice: 40, primaryColor: "#3e4834", patternColor: "#e6c9a8", tag: "أغطية الهواتف" },
-  { id: "nar-case", name: "Nar Phone Case", collection: "PhoneCases", collectionAr: "أغطية الهواتف", currentPrice: 40, originalPrice: 40, primaryColor: "#8c2d19", patternColor: "#e6cdac", tag: "أغطية الهواتف" }
+  { id: "royal-red", name: "سجاد رُقي الأحمر الملكي (Royal Red)", collection: "Mats", collectionAr: "الأحمر الملكي", currentPrice: 70, originalPrice: 100, image: "/royal-red.jpg", tag: "الأكثر مبيعاً" },
+  { id: "royal-blue", name: "سجاد رُقي الأزرق الملكي (Royal Blue)", collection: "Mats", collectionAr: "الأزرق الملكي", currentPrice: 70, originalPrice: 100, image: "/royal-blue.jpg", tag: "جديد" },
+  { id: "luxury-black", name: "سجاد رُقي الأسود الفاخر (Luxury Black)", collection: "Mats", collectionAr: "الأسود الفاخر", currentPrice: 70, originalPrice: 100, image: "/luxury-black.jpg", tag: "الأكثر مبيعاً" },
+  { id: "classic-brown", name: "سجاد رُقي البني الكلاسيكي (Classic Brown)", collection: "Mats", collectionAr: "البني الكلاسيكي", currentPrice: 70, originalPrice: 100, image: "/classic-brown.jpg", tag: "كلاسيك" }
 ];
 
 // Car Models Database
@@ -118,7 +82,6 @@ document.addEventListener("DOMContentLoaded", () => {
   setupFaqAccordion();
   
   // Custom design filters & collection loaders
-  setupCollectionFilters();
   setupFitExplainerTabs();
   setupScrollHeader();
   
@@ -242,23 +205,19 @@ function applyCarAnnotation() {
       carModelSelect.value = "";
       carModelSelect.disabled = true;
       customizerSubmitBtn.disabled = true;
-      renderProductsByCollection("Classics");
+      renderAllProducts();
     });
   }
 
-  const activeTab = document.querySelector(".collection-filter-btn.active");
-  const activeFilter = activeTab ? activeTab.getAttribute("data-collection") : "Classics";
-  renderProductsByCollection(activeFilter);
+  renderAllProducts();
 }
 
 // Render Products
-function renderProductsByCollection(collection) {
+function renderAllProducts() {
   if (!productsListContainer) return;
   productsListContainer.innerHTML = "";
 
-  const filteredList = products.filter(p => p.collection === collection);
-
-  filteredList.forEach(p => {
+  products.forEach(p => {
     const card = document.createElement("a");
     card.className = "product-card";
     card.href = "#";
@@ -269,42 +228,13 @@ function renderProductsByCollection(collection) {
       openOrderModal(p.id);
     });
 
-    const isCase = p.collection === "PhoneCases";
-    const carText = isCase 
-      ? "غطاء هاتف فاخر متطابق"
-      : (selectedCar ? `تفصيل مخصص لسيارة ${selectedCar.make}` : `تفصيل دقيق (${currentFitType === "v1" ? "مقاس V1" : (currentFitType === "v2" ? "مقاس V2" : "مخصص")})`);
+    const carText = selectedCar 
+      ? `تفصيل مخصص لسيارة ${selectedCar.make}` 
+      : `تفصيل ليزري دقيق (${currentFitType === "v1" ? "مقاس V1" : (currentFitType === "v2" ? "مقاس V2" : "مخصص")})`;
 
-    let graphicHtml = "";
-    if (isCase) {
-      graphicHtml = `
-        <div style="width: 120px; height: 190px; border-radius: 12px; background-color: ${p.primaryColor}; border: 3px solid ${p.patternColor}; display: flex; flex-direction: column; justify-content: space-between; padding: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.15); overflow: hidden; position: relative;">
-          <div style="width: 35px; height: 35px; border-radius: 6px; border: 1.5px stroke ${p.patternColor}; background-color: rgba(0,0,0,0.2); align-self: flex-start;"></div>
-          <div style="position: absolute; inset: 0; opacity: 0.15; background-image: radial-gradient(${p.patternColor} 1px, transparent 0); background-size: 10px 10px;"></div>
-          <span style="font-family: var(--font-italiana); font-size: 8px; color: ${p.patternColor}; text-align: center; letter-spacing: 1px;">O</span>
-        </div>
-      `;
-    } else {
-      graphicHtml = `
-        <div class="product-mats-layout">
-          <div class="product-mats-top">
-            <div class="product-mat-driver">
-              ${renderMatSvg("driver", p.primaryColor, p.patternColor)}
-            </div>
-            <div class="product-mat-passenger">
-              ${renderMatSvg("passenger", p.primaryColor, p.patternColor)}
-            </div>
-          </div>
-          <div class="product-mats-bottom">
-            <div class="product-mat-rear">
-              ${renderMatSvg("rear", p.primaryColor, p.patternColor)}
-            </div>
-            <div class="product-mat-rear">
-              ${renderMatSvg("rear", p.primaryColor, p.patternColor)}
-            </div>
-          </div>
-        </div>
-      `;
-    }
+    const graphicHtml = `
+      <img src="${p.image}" alt="${p.name}" class="product-card-img" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease-editorial);" />
+    `;
 
     card.innerHTML = `
       <div class="product-image-container">
@@ -313,10 +243,10 @@ function renderProductsByCollection(collection) {
         <div class="card-info-box">
           <div class="label label-muted product-tag">${p.tag}</div>
           <div class="product-title-row">
-            <h3 class="serif product-title">${p.name}</h3>
+            <h3 class="serif product-title" style="font-size: 20px; line-height: 1.2;">${p.name}</h3>
             <div class="product-prices">
               <span class="price-original">${p.originalPrice > p.currentPrice ? `${p.originalPrice} د.أ` : ''}</span>
-              <span class="price-current">${p.currentPrice} د.أ</span>
+              <span class="price-current" style="font-size: 20px;">${p.currentPrice} د.أ</span>
             </div>
           </div>
           <div style="font-size: 10px; color: var(--color-brass); margin-top: 4px; font-weight: 500;">
@@ -330,19 +260,7 @@ function renderProductsByCollection(collection) {
   });
 }
 
-// Bind tabs for selecting collections
-function setupCollectionFilters() {
-  const tabs = document.querySelectorAll(".collection-filter-btn");
-  tabs.forEach(tab => {
-    tab.addEventListener("click", (e) => {
-      tabs.forEach(t => t.classList.remove("active"));
-      tab.classList.add("active");
-      
-      const filter = tab.getAttribute("data-collection");
-      renderProductsByCollection(filter);
-    });
-  });
-}
+
 
 // Setup Fit Explainer Tabs
 function setupFitExplainerTabs() {
@@ -392,22 +310,17 @@ function openOrderModal(productId) {
   const prod = products.find(p => p.id === productId);
   if (!prod) return;
 
-  const isCase = prod.collection === "PhoneCases";
-  const carText = isCase ? "أغطية الهواتف" : (selectedCar ? `${selectedCar.make} - ${selectedCar.model} (${selectedCar.fit === "v1" ? "دواسة معلقة V1" : (selectedCar.fit === "v2" ? "دواسة أرضية V2" : "مخصص")})` : "يرجى تحديد تفاصيل السيارة لاحقاً");
+  const carText = selectedCar 
+    ? `${selectedCar.make} - ${selectedCar.model} (${selectedCar.fit === "v1" ? "دواسة معلقة V1" : (selectedCar.fit === "v2" ? "دواسة أرضية V2" : "مخصص")})` 
+    : "يرجى تحديد تفاصيل السيارة لاحقاً";
 
   // Populate title
   contactProductTitle.textContent = prod.name;
   
   // Populate graphic thumbnail
-  if (isCase) {
-    contactMatPreviewBox.innerHTML = `
-      <div style="width: 100%; height: 100%; background-color: ${prod.primaryColor}; border: 3px solid ${prod.patternColor}; display: flex; align-items: center; justify-content: center; overflow:hidden;">
-        <span style="font-family: var(--font-italiana); font-size: 10px; color: ${prod.patternColor}; font-weight: bold;">O</span>
-      </div>
-    `;
-  } else {
-    contactMatPreviewBox.innerHTML = renderMatSvg("driver", prod.primaryColor, prod.patternColor);
-  }
+  contactMatPreviewBox.innerHTML = `
+    <img src="${prod.image}" alt="${prod.name}" style="width: 100%; height: 100%; object-fit: cover;" />
+  `;
 
   // Pre-filled Arabic text message to send via chat
   const prefilledMessage = `مرحباً رُقي ستايل، أود طلب تفصيل سجاد سيارات مخصص بنقشة: ${prod.name} (${prod.collectionAr}). معلومات سيارتي: ${carText}.`;
