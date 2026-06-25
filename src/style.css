@@ -240,6 +240,7 @@ header {
 .cart-trigger-btn {
   color: var(--color-charcoal);
   justify-self: end;
+  text-decoration: none;
 }
 
 .cart-trigger-btn:hover {
@@ -249,6 +250,23 @@ header {
 .cart-count {
   color: var(--color-brass);
   font-weight: 600;
+}
+
+.instagram-icon {
+  width: 18px;
+  height: 18px;
+  color: currentColor;
+  transition: var(--transition-fast);
+}
+
+.instagram-desktop-text {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .instagram-desktop-text {
+    display: inline;
+  }
 }
 
 .logo-link {
@@ -615,10 +633,27 @@ header.scrolled .logo-wordmark {
   padding-right: 20px;
 }
 
+@media (min-width: 768px) {
+  .products-scroller {
+    overflow-x: visible;
+    margin: 0;
+    padding: 16px 0;
+  }
+}
+
 .products-row {
   display: flex;
   gap: 20px;
   width: max-content;
+}
+
+@media (min-width: 768px) {
+  .products-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 100%;
+  }
 }
 
 /* Product Card Styling */
@@ -633,6 +668,12 @@ header.scrolled .logo-wordmark {
 @media (min-width: 640px) {
   .product-card {
     width: 350px;
+  }
+}
+
+@media (min-width: 768px) {
+  .product-card {
+    width: 100%;
   }
 }
 

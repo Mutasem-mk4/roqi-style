@@ -315,8 +315,8 @@ function renderProductsByCollection(collection) {
           <div class="product-title-row">
             <h3 class="serif product-title">${p.name}</h3>
             <div class="product-prices">
-              <span class="price-original">${p.originalPrice > p.currentPrice ? `€${p.originalPrice}` : ''}</span>
-              <span class="price-current">€${p.currentPrice}</span>
+              <span class="price-original">${p.originalPrice > p.currentPrice ? `${p.originalPrice} د.أ` : ''}</span>
+              <span class="price-current">${p.currentPrice} د.أ</span>
             </div>
           </div>
           <div style="font-size: 10px; color: var(--color-brass); margin-top: 4px; font-weight: 500;">
